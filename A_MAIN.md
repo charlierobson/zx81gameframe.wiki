@@ -1,6 +1,4 @@
-# Welcome to the zx81gameframe wiki!
-
-## A ZX81 machine code program framework. You know, for games.
+**A ZX81 machine code program framework. You know, for games.**
 
 My aim with this project is to give something that will be useful for those wanting to get going with developing software on the little black door wedge. People who don't want to get bogged down in the minutiae of building the supporting framework for their great idea.
 
