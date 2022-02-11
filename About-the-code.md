@@ -1,6 +1,3 @@
-
-## About the code
-
 The code is written to be used with the excellent assembler BRASS. It is TASM compatible and cross platform. Get it free [here](http://www.benryves.com/bin/brass/).
 
 Assemble the code thusly:
