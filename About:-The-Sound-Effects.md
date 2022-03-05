@@ -9,7 +9,7 @@ Effects are pretty simple to create and use. Using a windows program '[ayfxedit]
 
 Once you're used to the editor the effects are simple to make. Using the editor is [detailed elsewhere](https://github.com/Threetwosevensixseven/ayfxedit-improved#ay-sound-fx-editor-improved) so I won't repeat instructions here.
 
-**Using effects**
+**Using effects**  
 To play a sound in-game simply load A with the number of the effect you want to play and call the routine used to start it:
 
 ```
