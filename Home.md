@@ -4,4 +4,14 @@ My aim with this project is to give something that will be useful for those want
 
 The documentation on this wiki aims to describe some of the features of the framework and the code that goes into it, but it's not going to be a tutorial. You will still need to be working out the details.
 
+There are a number of branches of the code.
+
+* **master**
+  * Work in progress
+* **basic**
+  * A very cut-down version with just input handling
+* **advanced-with-sfx-and-display-interrupt**
+  * A more advanced framework with more bells and whistles
+
+
 _**SMB**_
