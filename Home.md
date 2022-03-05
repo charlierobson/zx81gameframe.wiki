@@ -13,5 +13,6 @@ There are a number of branches of the code.
 * **advanced-with-sfx-and-display-interrupt**
   * A more advanced framework with more bells and whistles
 
+The non-master branches will always be updated with bug fixes and they will always be ready-to-use. Consider them releases.
 
 _**SMB**_
