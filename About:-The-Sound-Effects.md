@@ -1,6 +1,6 @@
 Sound effects come courtesy of work done by [Shiru](https://shiru.untergrund.net/aboutme.shtml) and [Robin Verhagen-Guest](https://github.com/Threetwosevensixseven/ayfxedit-improved). Thanks chaps.
 
-Effects are pretty simple to create and use. Using a windows program 'ayfxedit' you create a collection of individual effects and save them together in a 'bank'. This is included in your code - in this case at the end of the ayfx player module - and initialised at the start of the program.
+Effects are pretty simple to create and use. Using a windows program '[ayfxedit](https://github.com/Threetwosevensixseven/ayfxedit-improved/releases)' you create a collection of individual effects and save them together in a 'bank'. This is included in your code - in this case at the end of the ayfx player module - and initialised at the start of the program.
 
 ```
     ld   hl,AYFXPLAYER._soundbank
