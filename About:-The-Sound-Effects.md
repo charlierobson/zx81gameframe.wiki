@@ -17,7 +17,7 @@ To play a sound in-game simply load A with the number of the effect you want to 
     CALL AYFXPLAYER._PLAY
 ```
 
-There are 3 channels for effects. When you already have 3 effects playing at one time the longest wounding one is chosen to be retired and replaced with the new effect.
+There are 3 channels for effects. When you already have 3 effects playing at one time the longest sounding one is chosen to be retired and replaced with the new effect.
 
 The player needs to be called regularly, more or less exactly once every 1/50th of a second, and in the case of the zx81gameframe code this is achieved by calling it from the display interrupt. If you're not using interrupts then calling it at the loop point of your game is ok as long as the game runs with a fairly consistent rate.
 
